@@ -31,6 +31,10 @@ cp -R plugins/handover-security-check-tw ~/.claude/skills/
 1. 把 skill 資料夾壓成 zip（zip 裡第一層是那個資料夾，裡面有 `SKILL.md`）。
 2. Claude 桌面版 → 設定 → Capabilities（功能）→ Skills → 上傳 zip。
 
-## 關於我們
+---
 
-WISE-Agent 瑋偲替 5 人以下的公司和工作室上線 AI 營運助理。官網：<https://www.wise-agent.tw>　LINE：<https://lin.ee/Pt4lODS>
+### 由 WISE-Agent 瑋偲製作
+
+我們替 5 人以下的公司和工作室上線 AI 營運助理：私訊回覆草稿、訂單排成出貨表、報價跟進、月底收支整理，送出前都等你確認。
+
+想把公司的重複工作交給 AI？[LINE 免費詢問](https://lin.ee/Pt4lODS)・[官網](https://www.wise-agent.tw)・[更多免費工具](https://github.com/wise-agent)
