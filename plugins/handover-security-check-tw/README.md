@@ -45,7 +45,7 @@
 ### Claude 桌面版
 
 1. 把這個資料夾壓成 zip（zip 裡第一層就是 `handover-security-check-tw/`，裡面有 `SKILL.md`）。
-2. Claude 桌面版 → 設定 → Capabilities（功能）→ Skills → 上傳 zip。
+2. Claude 桌面版：先開啟程式執行功能，新版在 Plugins → Add → Upload plugin 上傳 zip；仍是舊版側欄的話，走 Customize → Skills → + → Upload a skill。
 3. 桌面版不能直接跑 Trail of Bits 的腳本和外掛指令時，它會照規則讀你上傳的程式碼，並清楚標出「哪些是照規則人工檢查」。要完整跑，建議用 Claude Code。
 
 ## 台灣版改了哪裡
